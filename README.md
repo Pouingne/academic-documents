@@ -21,6 +21,6 @@ Research and teaching materials in transportation and environmental economics. T
 
 ## Traffic simulation
 
-[Explore METRO-QUÉBEC](https://github.com/Pouingne/metro-quebec) for the modelling approach and research questions behind the morning peak simulations.
+[Explore METRO-QUÉBEC](https://github.com/Pouingne/metro-quebec) for regional applications of [METROPOLIS2](https://metropolis2.org/), the transport simulator developed by André de Palma and Lucas Javaudin.
 
 [Québec–Lévis · MP4](https://pouingne.github.io/academic-documents/Morning_Peak_Traffic_Dynamics_Quebec_Levis_WebLoop.mp4) · [Saguenay · MP4](https://pouingne.github.io/academic-documents/Morning_Peak_Traffic_Dynamics_Saguenay_WebLoop.mp4)
